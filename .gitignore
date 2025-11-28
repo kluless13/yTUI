@@ -1,0 +1,31 @@
+# Build artifacts
+/target/
+**/target/
+**/*.rlib
+**/*.rmeta
+*.dSYM
+
+# Coverage and profiling data
+*.profraw
+*.profdata
+
+# Large local datasets
+ytmapi-rs/test_json/
+
+# Environment & credentials
+.env
+.env.*
+*.env
+cookies.txt
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Editor & OS cruft
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
